@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support | Precision Tech</title>
+    <link rel="stylesheet" href="style/style.css">
+    <script defer src="app.js"></script>
+</head>
+<body data-page="support">
+
+<header class="pt-header">
+    <div class="pt-container header-inner">
+        <div class="logo-area">
+            <div class="logo-mark">PT</div>
+            <div class="logo-text">
+                <span class="logo-main">Precision Tech</span>
+                <span class="logo-sub">Support Centre</span>
+            </div>
+        </div>
+        <nav class="pt-nav">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="custom-pc.html" class="nav-link">Build Your PC</a>
+            <a href="prebuilt.html" class="nav-link">Prebuilt PCs</a>
+            <a href="support.html" class="nav-link active">Support</a>
+            <button class="pt-btn tiny ghost login-toggle" type="button">Login</button>
+            <a href="cart.html" class="nav-link nav-cart">
+                Cart <span id="cart-count" class="cart-count">0</span>
+            </a>
+        </nav>
+    </div>
+</header>
+
+<section class="pt-section">
+    <div class="pt-container support-layout">
+        <div class="support-main">
+            <h1 class="section-title">Support & Contact</h1>
+            <p>
+                If you have questions about an order, need help troubleshooting, or want build advice,
+                you can reach our support team directly.
+            </p>
+
+            <div class="support-card">
+                <h2>Email Support</h2>
+                <p>
+                    For all sales and support enquiries, email us at:
+                </p>
+                <p class="support-email">
+                    <a href="mailto:sale.PrecisionTech@gmail.com">
+                        sale.PrecisionTech@gmail.com
+                    </a>
+                </p>
+                <p>
+                    Include your order number (if you have one), a brief description of the issue,
+                    and any relevant screenshots or photos.
+                </p>
+            </div>
+
+            <div class="support-card">
+                <h2>Quick Contact Form</h2>
+                <form class="support-form" id="support-form">
+                    <div class="form-row">
+                        <label for="support-name">Name</label>
+                        <input type="text" id="support-name" required>
+                    </div>
+                    <div class="form-row">
+                        <label for="support-email">Email</label>
+                        <input type="email" id="support-email" required>
+                    </div>
+                    <div class="form-row">
+                        <label for="support-topic">Topic</label>
+                        <select id="support-topic">
+                            <option>Order Status</option>
+                            <option>Technical Issue</option>
+                            <option>Build Advice</option>
+                            <option>Warranty & Returns</option>
+                        </select>
+                    </div>
+                    <div class="form-row">
+                        <label for="support-message">Message</label>
+                        <textarea id="support-message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="pt-btn primary">Send Message</button>
+                    <p id="support-feedback" class="support-note" role="status" aria-live="polite">
+                        Your message will open in your email app and be sent to sale.PrecisionTech@gmail.com.
+                    </p>
+                </form>
+            </div>
+        </div>
+
+        <aside class="support-aside">
+            <h2>Support Hours</h2>
+            <ul class="support-hours">
+                <li>Mon–Fri: 9:00–18:00 (UK time)</li>
+                <li>Sat: 10:00–16:00</li>
+                <li>Sun & Bank Holidays: Email only</li>
+            </ul>
+
+            <h2>Warranty Overview</h2>
+            <p>
+                All Precision Tech systems include a 3‑year warranty covering parts and labour.
+                Accidental damage and user‑induced damage are not covered.
+            </p>
+        </aside>
+    </div>
+</section>
+
+<footer class="pt-footer">
+    <div class="pt-container footer-inner">
+        <p class="footer-text">© 2026 Precision Tech. Built with precision, supported with care.</p>
+    </div>
+</footer>
+
+</body>
+</html>

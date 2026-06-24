@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Build Your PC | Precision Tech</title>
+    <link rel="stylesheet" href="style/style.css">
+    <script defer src="app.js"></script>
+</head>
+<body data-page="builder">
+
+<header class="pt-header">
+    <div class="pt-container header-inner">
+        <div class="logo-area">
+            <div class="logo-mark">PT</div>
+            <div class="logo-text">
+                <span class="logo-main">Precision Tech</span>
+                <span class="logo-sub">Custom Builder</span>
+            </div>
+        </div>
+        <nav class="pt-nav">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="custom-pc.html" class="nav-link active">Build Your PC</a>
+            <a href="prebuilt.html" class="nav-link">Prebuilt PCs</a>
+            <a href="support.html" class="nav-link">Support</a>
+            <button class="pt-btn tiny ghost login-toggle" type="button">Login</button>
+            <a href="cart.html" class="nav-link nav-cart">
+                Cart <span id="cart-count" class="cart-count">0</span>
+            </a>
+        </nav>
+    </div>
+</header>
+
+<section class="pt-section">
+    <div class="pt-container builder-layout">
+        <div class="builder-main">
+            <h1 class="section-title">Custom PC Builder</h1>
+            <p>Choose your components and we’ll calculate an estimated price in real time.</p>
+
+            <form id="builder-form" class="builder-form">
+                <div class="builder-group">
+                    <label for="cpu">CPU</label>
+                    <select id="cpu" name="cpu" data-price>
+                        <option value="Ryzen 5 5600|160">Ryzen 5 5600 — £160</option>
+                        <option value="Ryzen 7 7800X3D|320">Ryzen 7 7800X3D — £320</option>
+                        <option value="Intel i5‑13400F|190">Intel i5‑13400F — £190</option>
+                        <option value="Intel i7‑13700K|360">Intel i7‑13700K — £360</option>
+                    </select>
+                </div>
+
+                <div class="builder-group">
+                    <label for="gpu">Graphics Card</label>
+                    <select id="gpu" name="gpu" data-price>
+                        <option value="RTX 4060|280">RTX 4060 — £280</option>
+                        <option value="RTX 4070|520">RTX 4070 — £520</option>
+                        <option value="RTX 4080|980">RTX 4080 — £980</option>
+                        <option value="RX 7800 XT|550">RX 7800 XT — £550</option>
+                    </select>
+                </div>
+
+                <div class="builder-group">
+                    <label for="ram">Memory (RAM)</label>
+                    <select id="ram" name="ram" data-price>
+                        <option value="16GB DDR4|60">16GB DDR4 — £60</option>
+                        <option value="32GB DDR4|100">32GB DDR4 — £100</option>
+                        <option value="32GB DDR5|140">32GB DDR5 — £140</option>
+                        <option value="64GB DDR5|260">64GB DDR5 — £260</option>
+                    </select>
+                </div>
+
+                <div class="builder-group">
+                    <label for="storage">Storage</label>
+                    <select id="storage" name="storage" data-price>
+                        <option value="1TB NVMe SSD|70">1TB NVMe SSD — £70</option>
+                        <option value="2TB NVMe SSD|120">2TB NVMe SSD — £120</option>
+                        <option value="1TB NVMe + 2TB HDD|130">1TB NVMe + 2TB HDD — £130</option>
+                    </select>
+                </div>
+
+                <div class="builder-group">
+                    <label for="case">Case</label>
+                    <select id="case" name="case" data-price>
+                        <option value="Precision Glass ATX|90">Precision Glass ATX — £90</option>
+                        <option value="Precision Airflow ATX|110">Precision Airflow ATX — £110</option>
+                        <option value="Compact mATX|70">Compact mATX — £70</option>
+                    </select>
+                </div>
+
+                <div class="builder-group">
+                    <label for="psu">Power Supply</label>
+                    <select id="psu" name="psu" data-price>
+                        <option value="650W 80+ Gold|80">650W 80+ Gold — £80</option>
+                        <option value="750W 80+ Gold|100">750W 80+ Gold — £100</option>
+                        <option value="850W 80+ Platinum|140">850W 80+ Platinum — £140</option>
+                    </select>
+                </div>
+
+                <div class="builder-group">
+                    <label for="cooling">Cooling</label>
+                    <select id="cooling" name="cooling" data-price>
+                        <option value="Tower Air Cooler|45">Tower Air Cooler — £45</option>
+                        <option value="240mm AIO|95">240mm AIO — £95</option>
+                        <option value="360mm AIO|140">360mm AIO — £140</option>
+                    </select>
+                </div>
+
+                <div class="builder-group">
+                    <label for="os">Operating System</label>
+                    <select id="os" name="os" data-price>
+                        <option value="Windows 11 Home|110">Windows 11 Home — £110</option>
+                        <option value="Windows 11 Pro|150">Windows 11 Pro — £150</option>
+                        <option value="No OS|0">No OS — £0</option>
+                    </select>
+                </div>
+
+                <div class="builder-summary">
+                    <h2>Your Build Summary</h2>
+                    <ul id="builder-summary-list"></ul>
+                    <div class="builder-total">
+                        <span>Estimated Price:</span>
+                        <span id="builder-total-price">£0</span>
+                    </div>
+                    <button type="button"
+                            id="builder-add-cart"
+                            class="pt-btn primary">
+                        Add Custom Build to Cart
+                    </button>
+                </div>
+            </form>
+        </div>
+
+        <aside class="builder-aside">
+            <h2>Build Tips</h2>
+            <ul class="tips-list">
+                <li>Pair high‑end GPUs with at least a 750W PSU.</li>
+                <li>For streaming and editing, 32GB RAM is a great sweet spot.</li>
+                <li>NVMe SSDs dramatically reduce load times and boot times.</li>
+            </ul>
+            <p class="aside-note">
+                All custom builds are manually checked for compatibility by our technicians before assembly.
+            </p>
+        </aside>
+    </div>
+</section>
+
+<footer class="pt-footer">
+    <div class="pt-container footer-inner">
+        <p class="footer-text">Need help with your build? Visit our <a href="support.html">Support</a> page.</p>
+    </div>
+</footer>
+
+</body>
+</html>

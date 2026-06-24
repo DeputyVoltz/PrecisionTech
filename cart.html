@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart | Precision Tech</title>
+    <link rel="stylesheet" href="style/style.css">
+    <script defer src="app.js"></script>
+</head>
+<body data-page="cart">
+
+<header class="pt-header">
+    <div class="pt-container header-inner">
+        <div class="logo-area">
+            <div class="logo-mark">PT</div>
+            <div class="logo-text">
+                <span class="logo-main">Precision Tech</span>
+                <span class="logo-sub">Your Cart</span>
+            </div>
+        </div>
+        <nav class="pt-nav">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="custom-pc.html" class="nav-link">Build Your PC</a>
+            <a href="prebuilt.html" class="nav-link">Prebuilt PCs</a>
+            <a href="support.html" class="nav-link">Support</a>
+            <button class="pt-btn tiny ghost login-toggle" type="button">Login</button>
+            <a href="cart.html" class="nav-link nav-cart active">
+                Cart <span id="cart-count" class="cart-count">0</span>
+            </a>
+        </nav>
+    </div>
+</header>
+
+<section class="pt-section">
+    <div class="pt-container">
+        <h1 class="section-title">Your Cart</h1>
+        <div id="cart-items" class="cart-items"></div>
+
+        <div class="cart-summary">
+            <div class="cart-total-row">
+                <span>Subtotal:</span>
+                <span id="cart-subtotal">£0</span>
+            </div>
+            <div class="cart-total-row">
+                <span>Estimated Build & Setup:</span>
+                <span id="cart-build-fee">£0</span>
+            </div>
+            <div class="cart-total-row grand">
+                <span>Total:</span>
+                <span id="cart-total">£0</span>
+            </div>
+            <button class="pt-btn primary" id="cart-checkout">Proceed to Checkout</button>
+            <p class="cart-note">
+                This sends your order request directly to the Precision Tech team via email.
+            </p>
+        </div>
+    </div>
+</section>
+
+<footer class="pt-footer">
+    <div class="pt-container footer-inner">
+        <p class="footer-text">Need help with your order? Visit <a href="support.html">Support</a>.</p>
+    </div>
+</footer>
+
+</body>
+</html>
